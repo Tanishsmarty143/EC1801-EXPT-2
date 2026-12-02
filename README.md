@@ -21,10 +21,26 @@ File name	Purpose
 logic_gates.v	Logic-gate RTL
 logic_gates_tb.v	All input combinations and VCD generation
  # Verilog  Program
+// gedit basic_gates.v
 
+module basic_gates ( input wire a, input wire b, output wire y_and, output wire y_or, output wire y_not );
+
+assign y_and = a & b;   // AND gate
+assign y_or  = a | b;   // OR gate
+assign y_not = ~a;      // NOT gate (inverter) 
+
+endmodule
 # **Test Bench Program**
+// gedit basic_gates.v
+module basic_gates ( input wire a, input wire b, output wire y_and, output wire y_or, output wire y_not );
 
+assign y_and = a & b;   // AND gate
 
+assign y_or  = a | b;   // OR gate
+
+assign y_not = ~a;      // NOT gate (inverter)
+
+endmodule
 
 
  
@@ -78,7 +94,7 @@ Y_NOT = A'
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 Output
 # OUTPUT
-
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-24 at 8 17 54 AM" src="https://github.com/user-attachments/assets/58082b60-00d5-4d0f-bef6-d691deec94ad" />
 
  
 # Viva-Voce Questions
