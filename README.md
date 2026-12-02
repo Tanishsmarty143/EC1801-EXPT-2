@@ -25,31 +25,32 @@ logic_gates_tb.v	All input combinations and VCD generation
 
 module basic_gates (
 
- input wire a,
+    input wire a,
  
- input wire b,
+    input wire b,
  
- output wire y_and,
+    output wire y_and,
  
- output wire y_or,
+    output wire y_or,
  
- output wire y_not
+    output wire y_not
  
 );
 
-assign y_and = a & b;   // AND gate
+    assign y_and = a & b;   // AND gate
 
-assign y_or  = a | b;   // OR gate
+    assign y_or  = a | b;   // OR gate
 
-assign y_not = ~a;      // NOT gate (inverter) 
+    assign y_not = ~a;      // NOT gate (inverter) 
 
 endmodule
+
 # **Test Bench Program**
 module tb2;
 
-   reg a, b; 
+    reg a, b; 
 
-   wire y_and, y_or, y_not; 
+    wire y_and, y_or, y_not; 
    
    // Instantiate the design under test (DUT)
    
